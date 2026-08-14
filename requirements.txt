@@ -1,0 +1,4 @@
+faster-whisper
+numpy
+pyopenjtalk  # audit.py only
+# style_bert_vits2: install the Style-Bert-VITS2 repo and set SBV2_PATH
